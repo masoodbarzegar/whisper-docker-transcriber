@@ -1,0 +1,31 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.db
+*.sqlite3
+
+# Virtual environments
+.env
+.venv
+env/
+venv/
+
+# Audio and output files
+audio/*
+Baudio/*
+output/*
+
+# Keep folders but ignore their content
+!audio/.gitkeep
+!Baudio/.gitkeep
+!output/.gitkeep
+
+# Docker
+*.log
+.dockerignore
+
+# OS files
+.DS_Store
+Thumbs.dbThumbs.db
