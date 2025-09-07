@@ -1,0 +1,15 @@
+version: "3.8"
+
+services:
+  whisper:
+    build: .
+    container_name: whisper-app             # Custom container name
+    volumes:
+      # Mount python file for applying changes without rebuild
+      - ./app:/app
+      - ./audio:/audio
+      - ./output:/output
+      - ./Baudio:/Baudio
+    working_dir: /app
+    tty: true
+    command: ["bash"]
